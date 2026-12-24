@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="A tiny drum machine for your big main-character energy. Tap a pad or hit a key and make some noise.">
+  <link rel="stylesheet" href="style.css">
+  <title>NOISE CLUB — make some noise</title>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Noise Club home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>NOISE CLUB</span>
+      </a>
+      <span class="top-note"><span class="live-dot" aria-hidden="true"></span> THE INTERNET'S TINIEST DRUM KIT</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR BEDROOM STUDIO ERA</p>
+        <h1 id="page-title">Make some<br><span>NOISE.</span><span class="title-spark" aria-hidden="true">✳</span></h1>
+        <p class="intro-text">No lessons. No pressure. Just you, nine sounds, and a suspicious amount of main-character energy.</p>
+        <div class="play-hint">
+          <span class="hint-icon" aria-hidden="true">↘</span>
+          <span>Tap a pad or press a key to start</span>
+        </div>
+      </div>
+      <div class="sticker" aria-label="Good vibes only">
+        <span>GOOD<br>VIBES<br>ONLY</span>
+        <span class="sticker-star" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="machine" aria-label="Drum machine">
+      <div class="machine-top">
+        <div>
+          <p class="section-kicker">PICK YOUR WEAPON</p>
+          <h2>The pad pack <span>↴</span></h2>
+        </div>
+        <div class="now-playing" aria-live="polite" aria-atomic="true">
+          <span class="playing-indicator" aria-hidden="true"></span>
+          <span id="status">WAITING FOR THE DROP</span>
+        </div>
+      </div>
+
+      <div class="pads" aria-label="Sound pads">
+        <button class="pad pad-lime" type="button" data-key="q" data-sound="boom" aria-label="Play boom, Q key">
+          <span class="pad-number">01 / LOW END</span><kbd>Q</kbd><span class="pad-name">BOOM</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-pink" type="button" data-key="w" data-sound="clap" aria-label="Play clap, W key">
+          <span class="pad-number">02 / HANDS UP</span><kbd>W</kbd><span class="pad-name">CLAP</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-blue" type="button" data-key="e" data-sound="hihat" aria-label="Play hi-hat, E key">
+          <span class="pad-number">03 / TICK TICK</span><kbd>E</kbd><span class="pad-name">HI-HAT</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-orange" type="button" data-key="r" data-sound="kick" aria-label="Play kick, R key">
+          <span class="pad-number">04 / HEARTBEAT</span><kbd>R</kbd><span class="pad-name">KICK</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-purple" type="button" data-key="t" data-sound="openhat" aria-label="Play open hi-hat, T key">
+          <span class="pad-number">05 / LET IT BREATHE</span><kbd>T</kbd><span class="pad-name">OPEN HAT</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-yellow" type="button" data-key="y" data-sound="ride" aria-label="Play ride cymbal, Y key">
+          <span class="pad-number">06 / KEEP IT ROLLING</span><kbd>Y</kbd><span class="pad-name">RIDE</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-mint" type="button" data-key="u" data-sound="snare" aria-label="Play snare, U key">
+          <span class="pad-number">07 / THE SNAP</span><kbd>U</kbd><span class="pad-name">SNARE</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-lavender" type="button" data-key="i" data-sound="tink" aria-label="Play tink, I key">
+          <span class="pad-number">08 / LITTLE SPARK</span><kbd>I</kbd><span class="pad-name">TINK</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+        <button class="pad pad-coral" type="button" data-key="o" data-sound="tom" aria-label="Play tom, O key">
+          <span class="pad-number">09 / DRAMA BUTTON</span><kbd>O</kbd><span class="pad-name">TOM</span><span class="pad-corner" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="footer-credit">MADE BY <strong>ISHITHA.V</strong> <span class="footer-heart" aria-hidden="true">♥</span></span>
+      <a class="footer-github" href="https://github.com/Ishita215/Noice_Club" target="_blank" rel="noopener noreferrer">
+        <span class="github-mark" aria-hidden="true">GH</span>
+        <span>GITHUB <strong>@ISHITA215</strong></span>
+        <span class="github-arrow" aria-hidden="true">↗</span>
+      </a>
+    </footer>
+  </main>
+
+  <audio data-sound="boom" src="sounds/boom.wav" preload="auto"></audio>
+  <audio data-sound="clap" src="sounds/clap.wav" preload="auto"></audio>
+  <audio data-sound="hihat" src="sounds/hihat.wav" preload="auto"></audio>
+  <audio data-sound="kick" src="sounds/kick.wav" preload="auto"></audio>
+  <audio data-sound="openhat" src="sounds/openhat.wav" preload="auto"></audio>
+  <audio data-sound="ride" src="sounds/ride.wav" preload="auto"></audio>
+  <audio data-sound="snare" src="sounds/snare.wav" preload="auto"></audio>
+  <audio data-sound="tink" src="sounds/tink.wav" preload="auto"></audio>
+  <audio data-sound="tom" src="sounds/tom.wav" preload="auto"></audio>
+
+  <script>
+    const pads = [...document.querySelectorAll('.pad')];
+    const status = document.querySelector('#status');
+
+    function playPad(pad) {
+      const audio = document.querySelector(`audio[data-sound="${pad.dataset.sound}"]`);
+      if (!audio) return;
+
+      audio.currentTime = 0;
+      audio.play();
+      pad.classList.remove('playing');
+      void pad.offsetWidth;
+      pad.classList.add('playing');
+      status.textContent = `NOW PLAYING: ${pad.dataset.sound.toUpperCase()}`;
+    }
+
+    pads.forEach((pad) => {
+      pad.addEventListener('click', () => playPad(pad));
+      pad.addEventListener('animationend', () => pad.classList.remove('playing'));
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
+      const pad = pads.find((item) => item.dataset.key === event.key.toLowerCase());
+      if (pad) playPad(pad);
+    });
+  </script>
+</body>
+</html>
